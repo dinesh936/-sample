@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN FORM</title>
+</head>
+<body>
+    <h1> Login</h1>
+    <form>
+     <label for="name">NAME:</label> <input type="text" placeholder="Enter your name"><br>
+     <label type="text">EMAIL:</label><input type="email" placeholder=" Enter your email"><br>
+     <label type="text">Password:</label> <input type="text" placeholder="Enter your password"><br> 
+<h1>gender</h1>
+     <label><input type="radio" name="gender" value="Male"> Male</label>
+  <label><input type="radio" name="gender" value="Female"> Female</label>
+    </label><br>
+     <label for="message">Message</label><br>
+     <textarea id="mesage"  placeholder="type your message"></textarea> <br>
+<button onclick="">SUBMIT </button>
+    </form>
+
+
+</body>
+</html>
+<style>
+    /* Basic page setup */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page heading */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-top: 30px;
+}
+
+/* Form container */
+form {
+  background-color: #fff;
+  width: 400px;
+  margin: 30px auto;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Labels */
+label {
+  display: block;
+  margin: 10px 0 5px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Radio buttons */
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+/* Gender section */
+h1 + label, h1 + input {
+  margin-top: 0;
+}
+
+/* Textarea */
+textarea {
+  height: 80px;
+  resize: none;
+}
+
+/* Submit button */
+button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+/* Hover effect for button */
+button:hover {
+  background-color: #45a049;
+}
+
+/* Spacing for radio buttons */
+label input[type="radio"] {
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+</style>
